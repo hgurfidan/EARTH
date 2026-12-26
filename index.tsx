@@ -3,11 +3,10 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
 
-import { HashRouter } from 'react-router-dom';
-
-<HashRouter>
+// Seçenek B: BrowserRouter'a basename ekleme
+<BrowserRouter basename="/EARTH">
   <App />
-</HashRouter>
+</BrowserRouter>
 const rootElement = document.getElementById('root');
 if (!rootElement) {
   throw new Error("Could not find root element to mount to");
